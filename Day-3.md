@@ -1,0 +1,3 @@
+Having worked through the [Tutorial](https://reactjs.org/tutorial/tutorial.html) that was started at the end of last class over the weekend. We spent the first part of class quickly touching on each part of the tutorial where students had questions.
+
+Because we had a small class we took a diversion to look at [Redux](https://redux.js.org/basics) as a possible addition to the tutorial for the history section. We started going through the redux tutorial on the website, looking at [actions](https://redux.js.org/basics/actions) and [reducers](https://redux.js.org/basics/reducers).
