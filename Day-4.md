@@ -5,4 +5,5 @@ At the end of class we started [re-writing the project](https://github.com/awarn
 This was a fun diversion for a few classes, and only the briefest look at what Redux can do for us. Time permitting we will touch on Redux again and see what we can learn from it in the future.
 
 [Another Intro to Redux](https://www.smashingmagazine.com/2016/06/an-introduction-to-redux/)
+
 [The End of Redux](https://gist.github.com/idibidiart/49a095b6bc528638f34f)
