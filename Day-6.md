@@ -1,0 +1,3 @@
+Today we started work on our larger project a [pointing poker clone](https://github.com/awarnes/SummerClass/tree/master/pointing-poker). This will let us work with components, managing our state, and props as well as playing around with network calls to a database. We'll setup a user interface system and allow information to be saved.
+
+Tonight we worked through some of the basic components, and started to think about what our data schema would look like. On Wednesday we'll practice fetch and promises, and setup a project on Firebase and start to connect to it. 
